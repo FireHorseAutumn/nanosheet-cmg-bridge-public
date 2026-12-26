@@ -1,14 +1,17 @@
 # nanosheet-cmg-bridge
 
-C-V research code for comparing a nanosheet Poisson reference with BSIM-CMG.
-The 2026-12-25 regression resolves the old 28% classical-core discrepancy as
-an area-normalization error with retained parasitic capacitance. A small
-model-formulation difference remains.
+The first version of this comparison was wrong by 28%. The mistake was in the
+extraction, not the transistor model: I divided CMG charge by total gated area
+and the nanosheet result by planar sheet area, then left overlap and fringe
+capacitance in the total gate charge. This repository keeps that mistake visible
+and shows the corrected comparison.
 
-This is not a validated compact model. The scope is capacitance-voltage and
-charge-voltage only. There are no I-V, transport, transconductance,
-device-size-scaling, or production-node claims. The 7nm PTM-MG card supplies
-starting parameters. It is not a production PDK.
+The 2026-12-25 regression closes the old classical-core discrepancy within the
+accepted numerical coverage. A small model-formulation difference remains.
+
+This is C-V and Q-V research code, not a validated compact model. There are no
+I-V, transport, transconductance, device-size-scaling, or production-node
+claims. The 7nm PTM-MG card supplies starting parameters, not a production PDK.
 
 ## Main findings
 
