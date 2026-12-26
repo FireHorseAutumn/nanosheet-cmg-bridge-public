@@ -1,0 +1,35 @@
+--- upstream/7nfet.pm
++++ models/nanosheet_classical.pm
+@@ -1,7 +1,7 @@
+ ** PTM-MG 7nm HSPICE Model Card for HP NFET 
+ ** Nominal VDD=0.7V
+ 
+-.model nfet nmos level = 72 
++.model nfet bsimcmg_va 
+ + bulkmod = 1 
+ +lmin    = 1e-008          lmax    = 3e-008        
+ ************************************************************
+@@ -9,18 +9,18 @@
+ ************************************************************
+ *========================= flags ==========================*
+ +version = 105.03          bulkmod = 1               igcmod  = 1               igbmod  = 1             
+-+gidlmod = 0               iimod   = 0               geomod  = 1               rdsmod  = 1             
+++gidlmod = 0               iimod   = 0               geomod  = 0               rdsmod  = 0             
+ +rgatemod= 0               rgeomod = 1               shmod   = 0               nqsmod  = 0             
+-+coremod = 0               cgeomod = 2               capmod  = 0               tnom    = 300.15        
+++coremod = 0               cgeomod = 0               capmod  = 0               tnom    = 300.15        
+ *======================== process =========================*
+-+eot     = 6.2e-010        eotbox  = 1.4e-007        tfin    = 6.5e-009        toxp    = 1.15e-009     
+-+nbody   = 1e+022          phig    = 4.4243           epsrox  = 3.9             epsrsub = 11.9          
+++eot     = 1.5e-009        eotbox  = 1.4e-007        tfin    = 5e-009        toxp    = 1.5e-009     
+++nbody   = 1e+021          phig    = 4.07           epsrox  = 3.9             epsrsub = 11.9          
+ +easub   = 4.05            ni0sub  = 1.1e+016        bg0sub  = 1.12            nc0sub  = 2.86e+025     
+ +nsd     = 3e+026          ngate   = 0               nfin    = 1               d       = 4e-008        
+ +nseg    = 5               l       = 1.1e-008      
+ *========================== w/l ===========================*
+ +xl      = 0               lint    = 2e-010          ll      = 0               lln     = 1             
+-+llc     = 0               dlc     = 0               dlbin   = 0               hfin    = 1.8e-008      
+++llc     = 0               dlc     = 0               dlbin   = 0               hfin    = 1e-006      
+ +fech    = 1               deltaw  = 0               deltawcv= 0               fechcv  = 1             
+ +hepi    = 8e-009        
+ *======================== geometry ========================*

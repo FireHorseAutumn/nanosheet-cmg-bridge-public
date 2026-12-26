@@ -1,0 +1,11 @@
+--- upstream/7nfet.pm
++++ models/7nfet_va.pm
+@@ -1,7 +1,7 @@
+ ** PTM-MG 7nm HSPICE Model Card for HP NFET 
+ ** Nominal VDD=0.7V
+ 
+-.model nfet nmos level = 72 
++.model nfet bsimcmg_va 
+ + bulkmod = 1 
+ +lmin    = 1e-008          lmax    = 3e-008        
+ ************************************************************

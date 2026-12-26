@@ -1,0 +1,80 @@
+name,actual,tolerance,passed,evidence
+legacy_classical_dc_ac_abs,4.9593278839930865e-05,0.00015,True,results/raw/legacy_classical_dc.csv
+legacy_classical_dc_ac_rel,0.0015424619174866838,0.01,True,results/consistency.csv
+legacy_classical_op_ac_rel,0.0015434105334327392,0.01,True,results/raw/legacy_classical_ac.csv
+legacy_classical_dc_cggi_rel,0.0003045145303251821,0.01,True,results/raw/legacy_classical_dc.csv
+legacy_qm_dc_ac_abs,1.618723684301132e-05,0.00015,True,results/raw/legacy_qm_dc.csv
+legacy_qm_dc_ac_rel,0.0005055790910917377,0.01,True,results/consistency.csv
+legacy_qm_op_ac_rel,0.0005064785973999091,0.01,True,results/raw/legacy_qm_ac.csv
+legacy_qm_dc_cggi_rel,0.0004830363526719623,0.01,True,results/raw/legacy_qm_dc.csv
+classical_tsi_3_dc_ac_abs,0.00010280594767412068,0.00015,True,results/raw/classical_tsi_3_dc.csv
+classical_tsi_3_dc_ac_rel,0.004082598645707781,0.01,True,results/consistency.csv
+classical_tsi_3_op_ac_rel,0.00832352636108731,0.01,True,results/raw/classical_tsi_3_ac.csv
+classical_tsi_3_dc_cggi_rel,0.004205931985672192,0.01,True,results/raw/classical_tsi_3_dc.csv
+classical_tsi_5_dc_ac_abs,7.127115626876304e-05,0.00015,True,results/raw/classical_tsi_5_dc.csv
+classical_tsi_5_dc_ac_rel,0.0026053795202212356,0.01,True,results/consistency.csv
+classical_tsi_5_op_ac_rel,0.005309263596074095,0.01,True,results/raw/classical_tsi_5_ac.csv
+classical_tsi_5_dc_cggi_rel,0.0026896272542303624,0.01,True,results/raw/classical_tsi_5_dc.csv
+classical_tsi_8_dc_ac_abs,3.35416635968179e-05,0.00015,True,results/raw/classical_tsi_8_dc.csv
+classical_tsi_8_dc_ac_rel,0.0011069029917531294,0.01,True,results/consistency.csv
+classical_tsi_8_op_ac_rel,0.0022555094089028224,0.01,True,results/raw/classical_tsi_8_ac.csv
+classical_tsi_8_dc_cggi_rel,0.0011460638604029337,0.01,True,results/raw/classical_tsi_8_dc.csv
+qmshift_tsi_5_dc_ac_abs,2.4186667909417703e-05,0.00015,True,results/raw/qmshift_tsi_5_dc.csv
+qmshift_tsi_5_dc_ac_rel,0.0008830493460585293,0.01,True,results/consistency.csv
+qmshift_tsi_5_op_ac_rel,0.0017980248911252936,0.01,True,results/raw/qmshift_tsi_5_ac.csv
+qmshift_tsi_5_dc_cggi_rel,0.0009133566956936591,0.01,True,results/raw/qmshift_tsi_5_dc.csv
+centroid_tsi_5_dc_ac_abs,7.100975463578824e-05,0.00015,True,results/raw/centroid_tsi_5_dc.csv
+centroid_tsi_5_dc_ac_rel,0.0026053766642192607,0.01,True,results/consistency.csv
+centroid_tsi_5_op_ac_rel,0.005309263595616821,0.01,True,results/raw/centroid_tsi_5_ac.csv
+centroid_tsi_5_dc_cggi_rel,0.002689631102566182,0.01,True,results/raw/centroid_tsi_5_dc.csv
+qm_tsi_5_dc_ac_abs,2.409565953470985e-05,0.00015,True,results/raw/qm_tsi_5_dc.csv
+qm_tsi_5_dc_ac_rel,0.0008830464752571767,0.01,True,results/consistency.csv
+qm_tsi_5_op_ac_rel,0.0017980248905050357,0.01,True,results/raw/qm_tsi_5_ac.csv
+qm_tsi_5_dc_cggi_rel,0.0009133604753616743,0.01,True,results/raw/qm_tsi_5_dc.csv
+classical_toxp_2_dc_ac_abs,4.936986373596172e-05,0.00015,True,results/raw/classical_toxp_2_dc.csv
+classical_toxp_2_dc_ac_rel,0.0018018133001079398,0.01,True,results/consistency.csv
+classical_toxp_2_op_ac_rel,0.0036702697627908343,0.01,True,results/raw/classical_toxp_2_ac.csv
+classical_toxp_2_dc_cggi_rel,0.0018616459275168735,0.01,True,results/raw/classical_toxp_2_dc.csv
+centroid_toxp_2_dc_ac_abs,3.974372485276989e-05,0.00015,True,results/raw/centroid_toxp_2_dc.csv
+centroid_toxp_2_dc_ac_rel,0.00180181669311223,0.01,True,results/consistency.csv
+centroid_toxp_2_op_ac_rel,0.0036702697604403113,0.01,True,results/raw/centroid_toxp_2_ac.csv
+centroid_toxp_2_dc_cggi_rel,0.0018616486144767117,0.01,True,results/raw/centroid_toxp_2_dc.csv
+qmfactor_0p5_dc_ac_abs,4.1535051350502505e-05,0.00015,True,results/raw/qmfactor_0p5_dc.csv
+qmfactor_0p5_dc_ac_rel,0.001516663186456528,0.01,True,results/consistency.csv
+qmfactor_0p5_op_ac_rel,0.0030890220442158444,0.01,True,results/raw/qmfactor_0p5_ac.csv
+qmfactor_0p5_dc_cggi_rel,0.0015675396995392448,0.01,True,results/raw/qmfactor_0p5_dc.csv
+qmfactor_2_dc_ac_abs,8.206282465256232e-06,0.00015,True,results/raw/qmfactor_2_dc.csv
+qmfactor_2_dc_ac_rel,0.00029997154619436963,0.01,True,results/consistency.csv
+qmfactor_2_op_ac_rel,0.0006107292169681372,0.01,True,results/raw/qmfactor_2_ac.csv
+qmfactor_2_dc_cggi_rel,0.0003938746522405578,0.01,True,results/raw/qmfactor_2_dc.csv
+pb_matches_nanosheet_sp,1.2686727671361396e-08,2e-06,True,results/pb_cv.csv
+fermi_dirac_half_at_zero,0.7651470246254081,0.765147 +/- 1e-8,True,classical_reference.py
+fermi_dirac_boltzmann_tail,0.999999999271271,1 +/- 1e-8,True,classical_reference.py
+all_pb_points_converged,366,366,True,results/pb_cv.csv
+fd_charge_not_above_boltzmann_tsi_3,-553965.9813733101,0.0,True,results/pb_cv.csv
+fd_charge_not_above_boltzmann_tsi_5,-906169.232509613,0.0,True,results/pb_cv.csv
+fd_charge_not_above_boltzmann_tsi_8,-1415106.172328949,0.0,True,results/pb_cv.csv
+legacy_classical_high_bias_extrapolation_rejected,1.0286097030096135,> 0.01; excluded,True,results/limits.csv
+legacy_qm_high_bias_extrapolation_rejected,1.0287920565217097,> 0.01; excluded,True,results/limits.csv
+classical_tsi_3_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/classical_tsi_3_dc.csv
+classical_tsi_3_high_bias_extrapolation_rejected,0.9999505979899634,> 0.01; excluded,True,results/limits.csv
+classical_tsi_5_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/classical_tsi_5_dc.csv
+classical_tsi_5_high_bias_extrapolation_rejected,0.999948385488691,> 0.01; excluded,True,results/limits.csv
+classical_tsi_8_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/classical_tsi_8_dc.csv
+classical_tsi_8_high_bias_extrapolation_rejected,0.9999439580146515,> 0.01; excluded,True,results/limits.csv
+qmshift_tsi_5_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/qmshift_tsi_5_dc.csv
+qmshift_tsi_5_high_bias_extrapolation_rejected,0.9999472950071819,> 0.01; excluded,True,results/limits.csv
+centroid_tsi_5_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/centroid_tsi_5_dc.csv
+centroid_tsi_5_high_bias_extrapolation_rejected,0.9999483854886911,> 0.01; excluded,True,results/limits.csv
+qm_tsi_5_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/qm_tsi_5_dc.csv
+qm_tsi_5_high_bias_extrapolation_rejected,0.9999472950071822,> 0.01; excluded,True,results/limits.csv
+classical_toxp_2_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/classical_toxp_2_dc.csv
+classical_toxp_2_high_bias_extrapolation_rejected,0.9998848277880177,> 0.01; excluded,True,results/limits.csv
+centroid_toxp_2_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/centroid_toxp_2_dc.csv
+centroid_toxp_2_high_bias_extrapolation_rejected,0.9998848277880175,> 0.01; excluded,True,results/limits.csv
+qmfactor_0p5_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/qmfactor_0p5_dc.csv
+qmfactor_0p5_high_bias_extrapolation_rejected,0.9999478402699813,> 0.01; excluded,True,results/limits.csv
+qmfactor_2_double_gate_area,2.1999999999999998e-14,2.2e-14 m^2 gated; 1.1e-14 m^2 planar,True,results/raw/qmfactor_2_dc.csv
+qmfactor_2_high_bias_extrapolation_rejected,0.9999462043492111,> 0.01; excluded,True,results/limits.csv
+classical_toxp_has_no_centroid_effect,2.1065551498576803e-06,1e-05,True,results/cmg_cv.csv
+centroid_response_to_physical_toxp,0.7511563073032586,< 1 at Vg=0.7,True,results/cmg_cv.csv

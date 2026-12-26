@@ -1,0 +1,20 @@
+* Historical BSIM-CMG toolchain shakedown: Id(Vg) at Vd=VDD, PTM-MG 7nm HP NFET
+* This is not part of the C-V-only research claims or run_cv.py.
+.include models/7nfet_va.pm
+
+vd dd 0 dc 0.7
+vg gg 0 dc 0.0
+vs ss 0 dc 0.0
+ve ee 0 dc 0.0
+vt tt 0 dc 0.0
+
+N1 dd gg ss ee tt nfet
+
+.control
+pre_osdi $BSIMCMG_OSDI
+dc vg 0 0.7 0.01
+wrdata standalone_idvg.csv -i(vd)
+quit
+.endc
+
+.end

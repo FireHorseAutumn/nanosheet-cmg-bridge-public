@@ -1,0 +1,41 @@
+* Standalone 121-point Cgg(Vg) sweep at 1 MHz, Vd=Vs=Ve=Vt=0
+* run_cv.py instead uses cv_point.cir for the committed 61-point CSVs.
+.include models/nanosheet_classical.pm
+
+vd dd 0 dc 0
+vg gg 0 dc 0 ac 1
+vs ss 0 dc 0
+ve ee 0 dc 0
+vt tt 0 dc 0
+
+N1 dd gg ss ee tt nfet
+
+.control
+pre_osdi $BSIMCMG_OSDI
+set curplot = new
+set curplottitle = "Cgg sweep"
+set plot_out = $curplot
+let npts = 121
+let vgvals = vector(121)
+let cgg = vector(121)
+let idx = 0
+repeat 121
+  let vgnow = -0.2 + idx*0.01
+  alter vg = vgnow
+  op
+  ac lin 1 1e6 1e6
+  let iv = i(vg)
+  let cggnow = -imag(iv[0])/(2*pi*1e6)
+  setplot $plot_out
+  let vgvals[idx] = vgnow
+  let cgg[idx] = ac1.cggnow
+  let idx = idx + 1
+  destroy ac1
+  destroy op1
+end
+setscale vgvals
+wrdata standalone_cv_nanosheet_classical.csv cgg
+quit
+.endc
+
+.end

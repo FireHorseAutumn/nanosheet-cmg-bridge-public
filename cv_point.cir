@@ -1,0 +1,21 @@
+* Single-point Cgg: run_cv.py substitutes $CARD and $VGB.
+.include models/$CARD
+
+vd dd 0 dc 0
+vg gg 0 dc $VGB ac 1
+vs ss 0 dc 0
+ve ee 0 dc 0
+vt tt 0 dc 0
+
+N1 dd gg ss ee tt nfet
+
+.control
+pre_osdi $BSIMCMG_OSDI
+op
+print @n1[cgg] @n1[cggi] @n1[weffcv] @n1[leffcv]
+ac lin 1 1e6 1e6
+print imag(i(vg))
+quit
+.endc
+
+.end
