@@ -28,7 +28,11 @@ transport, transconductance, device-size-scaling, or production-node claim.
 
 The old private repository, its full-card history, its remote license commit,
 and its visibility remain unchanged. Public release uses a separately reviewed
-patch-only root history. Publication state is pending at this entry.
+patch-only root history. The public root is
+`47d58af213426176b50493b7ba28b430798587f0` at
+https://github.com/FireHorseAutumn/nanosheet-cmg-bridge-public.
+GitHub reports PUBLIC. The remote root, repository page, commit page, and raw
+README were verified.
 
 ## 2026-12-25 canonical license revision
 
