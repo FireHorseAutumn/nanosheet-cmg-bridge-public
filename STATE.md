@@ -1,6 +1,6 @@
 # State
 
-## 2026-12-25 scientific regression and public-release preparation
+## 2026-12-25 scientific regression and public release
 
 The documented probes are complete. Direct DC charge and 1 MHz AC capacitance
 agree within the stated 1% tolerance over the accepted sweep. The old 28%
@@ -80,6 +80,5 @@ without the current Zhipu exclusion. The local `LICENSE` matches the current
 `qmc-rdma` text requested for this work. Reconcile this pre-existing remote
 commit before any future push.
 
-The project lifecycle remains dormant/review. The result remains C-V-only v0
-research with no I-V, transport, or production-node claim. The classical-core
-centroid discrepancy and the other recorded scientific questions remain open.
+The project lifecycle was dormant/review during that earlier preparation. Its
+open classical-core question is superseded by the scientific regression above.
